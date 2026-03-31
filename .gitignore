@@ -1,0 +1,7 @@
+ml_server/venv
+ml-model/venv
+venv/
+node_modules
+.env
+server/.env
+ml_server/.env

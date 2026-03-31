@@ -1,0 +1,40 @@
+.text-to-isl-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 12px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.result-card {
+  margin-top: 30px;
+}
+
+.isl-video {
+  width: 100%;
+  max-height: 350px;
+  border-radius: 12px;
+}
+
+.not-found {
+  margin-top: 20px;
+  color: #dc2626;
+  font-weight: 600;
+}
